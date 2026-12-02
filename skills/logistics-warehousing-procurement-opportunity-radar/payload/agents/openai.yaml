@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "物流仓储招投标采购机会雷达"
+display_name_en: "Logistics Warehousing Procurement Opportunity Radar"
+short_description: "发现仓储运营、仓库租赁、保管作业和仓配协同服务采购机会。"
+description: "发现仓储运营、仓库租赁、货物保管、装卸搬运、入出库、分拣包装、盘点理货、库存管理及仓配协同服务招投标采购机会：覆盖普通仓储、恒温恒湿、冷库冷藏、危险品仓储、保税仓储、档案及物资保管、第三方仓储和供应链仓储服务；按公告原文核验仓库地点、面积库容、货物类型、温湿度、设施设备、作业范围、资质许可、服务期限、计价及金额口径和关键时间；默认全国近30个自然日第1页，分析默认近6个月有限样本，排除仓库建设改造、货架或WMS单独采购、纯运输配送及仓储仅作背景的项目。"
+default_prompt: "使用 $logistics-warehousing-procurement-opportunity-radar 查询仓储运营、仓库租赁、保管作业、冷库及仓配协同服务采购机会，默认全国近30个自然日第1页并按公告原文核验。"
+examples_zh:
+  - "查全国近30天仓储运营、仓库租赁和货物保管服务采购公告，先看第1页。"
+  - "查冷库冷藏、恒温恒湿、危险品、保税仓储及装卸分拣包装服务项目。"
+  - "分析近6个月物流仓储采购公告的地区、仓储类型和采购阶段分布，说明样本范围。"
+examples_en:
+  - "Find nationwide warehousing operations, warehouse leasing and goods custody notices from the past 30 days, starting with page one."
+  - "Find cold storage, temperature-controlled, hazardous-goods, bonded warehousing, handling, sorting and packing service procurements."
+  - "Analyze the regional, warehousing-type and procurement-stage distribution of logistics warehousing notices over six months, stating the sample scope."
+interface:
+  display_name: "物流仓储招投标采购机会雷达"
+  short_description: "发现仓储运营、仓库租赁、保管作业和仓配协同服务采购机会。"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $logistics-warehousing-procurement-opportunity-radar 查找物流仓储招投标采购机会。"
